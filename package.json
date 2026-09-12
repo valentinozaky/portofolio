@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-root",
+  "scripts": {
+    "dev": "npm --prefix portfolio run dev -- -p 3000",
+    "build": "npm --prefix portfolio run build",
+    "start": "npm --prefix portfolio run start",
+    "lint": "npm --prefix portfolio run lint"
+  }
+}
